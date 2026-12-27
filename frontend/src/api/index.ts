@@ -1,4 +1,4 @@
-import axios from 'axios';
+import axios, { AxiosHeaders } from 'axios';
 
 export const AUTH_TOKEN_KEY = 'fairshare_auth_token';
 
@@ -9,15 +9,23 @@ export function setUnauthorizedListener(listener: UnauthorizedListener | null) {
   unauthorizedListener = listener;
 }
 
+const rawApiUrl = (import.meta.env.VITE_API_URL as string | undefined)?.trim();
+const normalizedApiUrl = rawApiUrl ? rawApiUrl.replace(/\/+$/, '') : '';
+const baseURL = normalizedApiUrl
+  ? normalizedApiUrl.endsWith('/api')
+    ? normalizedApiUrl
+    : `${normalizedApiUrl}/api`
+  : 'http://localhost:8080/api';
+
 const api = axios.create({
-  baseURL: 'http://localhost:8080/api',
+  baseURL,
 });
 
 api.interceptors.request.use((config) => {
   const token = localStorage.getItem(AUTH_TOKEN_KEY);
   if (token) {
-    config.headers = config.headers ?? {};
-    config.headers.Authorization = `Bearer ${token}`;
+    config.headers = AxiosHeaders.from(config.headers);
+    config.headers.set('Authorization', `Bearer ${token}`);
   }
   return config;
 });
