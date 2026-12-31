@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="fs-bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="50%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="fs-wallet" x1="22" y1="42" x2="106" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="fs-coin" x1="42" y1="18" x2="86" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base Tile -->
+  <rect width="128" height="128" rx="30" fill="#020617"/>
+  <rect x="6" y="6" width="116" height="116" rx="25" fill="#0f172a" stroke="url(#fs-bg)" stroke-width="5"/>
+
+  <!-- Gold Rupee Coin peeking out from wallet -->
+  <circle cx="64" cy="40" r="20" fill="url(#fs-coin)" stroke="#0f172a" stroke-width="3"/>
+  <!-- Geometric Rupee symbol (₹) -->
+  <path d="M56 30 H72 M56 36.5 H72 M62 30 C68 30 69 38.5 61 41.5 H56 L68.5 51" stroke="#451a03" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Wallet Body -->
+  <rect x="24" y="47" width="80" height="54" rx="12" fill="url(#fs-wallet)"/>
+  <!-- Wallet top subtle fold shadow -->
+  <path d="M24 59 C24 52.37 29.37 47 36 47 H92 C98.63 47 104 52.37 104 59 V62 H24 V59 Z" fill="#0f172a" fill-opacity="0.16"/>
+
+  <!-- Split subtle divider bar on wallet representing shared expenses -->
+  <line x1="36" y1="74" x2="66" y2="74" stroke="#020617" stroke-opacity="0.32" stroke-width="5" stroke-linecap="round"/>
+  <line x1="36" y1="86" x2="54" y2="86" stroke="#020617" stroke-opacity="0.24" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Wallet Clasp -->
+  <rect x="76" y="65" width="32" height="19" rx="9.5" fill="#0f172a"/>
+  <circle cx="85.5" cy="74.5" r="4.5" fill="#34d399"/>
+</svg>

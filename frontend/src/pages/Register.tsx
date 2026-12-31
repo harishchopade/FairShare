@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { User, Mail, Lock, UserPlus, Sparkles, AlertCircle, Info } from 'lucide-react';
+import { User, Mail, Lock, UserPlus, AlertCircle, Info } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { extractApiError } from '../types/expense';
 
@@ -47,11 +47,11 @@ export default function Register() {
     <div className="min-h-dvh flex items-center justify-center p-5 sm:p-8">
       <div className="w-full max-w-md space-y-6">
         <div className="flex items-center justify-center gap-3">
-          <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-400 via-teal-400 to-cyan-500 p-[1.5px] shadow-lg shadow-emerald-500/20">
-            <div className="w-full h-full rounded-[10.5px] bg-slate-950/90 flex items-center justify-center">
-              <Sparkles size={18} className="text-emerald-300" />
-            </div>
-          </div>
+          <img
+            src="/favicon.svg"
+            alt="FairShare"
+            className="w-10 h-10 rounded-xl shadow-lg shadow-emerald-500/20 shrink-0"
+          />
           <span className="text-2xl font-extrabold bg-clip-text text-transparent bg-gradient-to-r from-emerald-300 via-teal-300 to-cyan-400 tracking-tight">
             FairShare
           </span>

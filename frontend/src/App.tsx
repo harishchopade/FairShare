@@ -19,7 +19,6 @@ import {
   X,
   Plus,
   LayoutGrid,
-  Sparkles,
   LogOut,
   ShieldCheck,
   ShoppingBag,
@@ -53,15 +52,13 @@ const MORE_PATHS = ['/shopping-list', '/friends', '/categories', '/accounts'];
 function BrandLogo({ compact = false }: { compact?: boolean }) {
   return (
     <Link to="/" className="flex items-center gap-3 group">
-      <div
+      <img
+        src="/favicon.svg"
+        alt="FairShare"
         className={`${
           compact ? 'w-9 h-9 rounded-xl' : 'w-10 h-10 rounded-xl'
-        } bg-gradient-to-br from-emerald-400 via-teal-400 to-cyan-500 p-[1.5px] shadow-lg shadow-emerald-500/20 shrink-0`}
-      >
-        <div className="w-full h-full rounded-[10.5px] bg-slate-950/90 flex items-center justify-center">
-          <Sparkles size={compact ? 17 : 19} className="text-emerald-300" />
-        </div>
-      </div>
+        } shadow-lg shadow-emerald-500/20 shrink-0`}
+      />
       <div className="leading-tight">
         <span
           className={`${
@@ -292,11 +289,11 @@ function AppRoutes() {
     return (
       <div className="min-h-dvh flex items-center justify-center">
         <div className="flex flex-col items-center gap-3">
-          <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-emerald-400 to-cyan-500 p-[2px] animate-pulse">
-            <div className="w-full h-full rounded-[14px] bg-slate-950 flex items-center justify-center">
-              <Sparkles size={22} className="text-emerald-300" />
-            </div>
-          </div>
+          <img
+            src="/favicon.svg"
+            alt="FairShare"
+            className="w-12 h-12 rounded-2xl shadow-lg shadow-emerald-500/20 animate-pulse"
+          />
           <p className="text-sm text-slate-400 font-medium">Loading FairShare...</p>
         </div>
       </div>

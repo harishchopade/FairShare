@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { Mail, Lock, LogIn, Sparkles, AlertCircle, ShieldCheck, Users, Receipt } from 'lucide-react';
+import { Mail, Lock, LogIn, AlertCircle, ShieldCheck, Users, Receipt } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { extractApiError } from '../types/expense';
 
@@ -35,11 +35,11 @@ export default function Login() {
         <div className="absolute bottom-0 right-0 w-96 h-96 rounded-full bg-cyan-500/10 blur-3xl" />
 
         <div className="relative z-10 flex items-center gap-3">
-          <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-emerald-400 via-teal-400 to-cyan-500 p-[1.5px] shadow-lg shadow-emerald-500/20">
-            <div className="w-full h-full rounded-[10.5px] bg-slate-950/90 flex items-center justify-center">
-              <Sparkles size={20} className="text-emerald-300" />
-            </div>
-          </div>
+          <img
+            src="/favicon.svg"
+            alt="FairShare"
+            className="w-11 h-11 rounded-xl shadow-lg shadow-emerald-500/20 shrink-0"
+          />
           <div>
             <h1 className="text-2xl font-extrabold bg-clip-text text-transparent bg-gradient-to-r from-emerald-300 via-teal-300 to-cyan-400 tracking-tight">
               FairShare
@@ -91,11 +91,11 @@ export default function Login() {
       <div className="flex-1 flex items-center justify-center p-5 sm:p-8 lg:p-12">
         <div className="w-full max-w-md space-y-6">
           <div className="flex lg:hidden items-center justify-center gap-3 mb-2">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-400 via-teal-400 to-cyan-500 p-[1.5px] shadow-lg shadow-emerald-500/20">
-              <div className="w-full h-full rounded-[10.5px] bg-slate-950/90 flex items-center justify-center">
-                <Sparkles size={18} className="text-emerald-300" />
-              </div>
-            </div>
+            <img
+              src="/favicon.svg"
+              alt="FairShare"
+              className="w-10 h-10 rounded-xl shadow-lg shadow-emerald-500/20 shrink-0"
+            />
             <span className="text-2xl font-extrabold bg-clip-text text-transparent bg-gradient-to-r from-emerald-300 via-teal-300 to-cyan-400 tracking-tight">
               FairShare
             </span>
